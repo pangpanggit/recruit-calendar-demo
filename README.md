@@ -87,7 +87,7 @@ python3 -m http.server 8000
 | --- | --- |
 | `index.html` | 화면과 가상 데이터 |
 | `korea-map.json` | 시·도, 시·군·구 경계 |
-| `kcd/` | 실제 공고 하나(한국신용데이터 AI Product Builder)를 예시로 넣은 버전. KCD 공식 자료가 아니며, 다른 회사와 점검 기록은 가상 |
+| `kcd/` | 실제 공고 하나(한국신용데이터 AI Product Builder)를 예시로 넣은 버전. KCD 공식 자료가 아니며, 다른 회사와 점검 기록은 가상. 지원서에 쓴 이름에 맞춰 화면에는 '입사 지원 에이전트'로 표시하며, 채용 달력과 같은 도구 |
 | `docs/` | 시연 영상과 화면 캡처 |
 
 지도 경계는 통계청 2018년 자료를 [southkorea-maps](https://github.com/southkorea/southkorea-maps)에서 받아 단순하게 줄인 것입니다.
