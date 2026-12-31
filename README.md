@@ -4,7 +4,7 @@
 
 **[데모 열기](https://pangpanggit.github.io/recruit-calendar-demo/)** · [시연 영상 (약 1분)](docs/demo.mp4)
 
-> 이 저장소는 화면을 체험하는 데모입니다. 회사와 공고, 점검 기록은 모두 가상입니다. 실제 지원 내역과 공고 수집 코드는 들어 있지 않습니다.
+> 이 저장소는 화면을 체험하는 데모입니다. `kcd/`에 예시로 넣은 공고 하나를 빼면 회사와 공고, 점검 기록은 모두 가상입니다. 실제 지원 내역과 공고 수집 코드는 들어 있지 않습니다.
 
 ## 문제: 공고는 많은데, 나에게 맞는 공고를 고르기 어렵다
 
@@ -87,6 +87,7 @@ python3 -m http.server 8000
 | --- | --- |
 | `index.html` | 화면과 가상 데이터 |
 | `korea-map.json` | 시·도, 시·군·구 경계 |
+| `kcd/` | 실제 공고 하나(한국신용데이터 AI Product Builder)를 예시로 넣은 버전. KCD 공식 자료가 아니며, 다른 회사와 점검 기록은 가상 |
 | `docs/` | 시연 영상과 화면 캡처 |
 
 지도 경계는 통계청 2018년 자료를 [southkorea-maps](https://github.com/southkorea/southkorea-maps)에서 받아 단순하게 줄인 것입니다.
